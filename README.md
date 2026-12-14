@@ -50,25 +50,21 @@ This project builds two connected components:
 
 ## 4. Project Structure
 
-Multi_Product_Demand_Forecasting_Inventory_Optimization/
-├── data/
-│ ├── raw/ # Original M5 files (untouched)
-│ └── processed/ # sales_subset_500.csv, analytical_dataset.parquet,
-│ # features_dataset.parquet, demand_profile.csv
-├── notebooks/
-├── src/
-├── outputs/
-│ ├── forecasts/ # test_recursive_predictions.parquet,
-│ │ # val_recursive_predictions.parquet, baseline_predictions.parquet
-│ ├── eval/ # baseline_results.csv, val_model_comparison.csv,
-│ │ # test_model_comparison.csv, feature_importance.csv
-│ └── inventory/ # reorder_point_policy.csv, optimized_policy.csv,
-│ # optimization_summary.csv, scenario_analysis.csv
-├── visualisations/ # stage10_scenarios.png
-├── docs/
-├── main.ipynb # Complete end-to-end notebook (Stages 1–11)
-├── requirements.txt
-└── README.md
+    Multi_Product_Demand_Forecasting_Inventory_Optimization/
+    ├── data/
+    │   ├── raw/
+    │   └── processed/
+    ├── notebooks/
+    ├── src/
+    ├── outputs/
+    │   ├── forecasts/
+    │   ├── eval/
+    │   └── inventory/
+    ├── visualisations/
+    ├── docs/
+    ├── main.ipynb
+    ├── requirements.txt
+    └── README.md
 
 ---
 
