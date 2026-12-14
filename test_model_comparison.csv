@@ -1,0 +1,4 @@
+,MAE,RMSE,WAPE
+Naive,1.2401,2.6086,0.9874
+SeasonalNaive,1.2629,2.6262,1.0055
+XGBoost_recursive,1.0311,1.9322,0.821

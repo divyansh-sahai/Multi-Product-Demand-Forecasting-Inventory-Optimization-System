@@ -1,0 +1,10 @@
+metric,value
+total_units_rop,4419.0
+total_units_opt,6734.0
+total_spend_rop,7669.28
+total_spend_opt,9999.97
+series_stocked_rop,500.0
+series_stocked_opt,259.0
+total_shortfall_opt,2372.7
+coverage_ratio_opt,0.739
+budget,10000.0
